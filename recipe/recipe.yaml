@@ -15,7 +15,7 @@ source:
     - patches/0002-use-shared-library-type.patch
 
 build:
-  number: 4
+  number: 5
   skip:
     - win
   script:
